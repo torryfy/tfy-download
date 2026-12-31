@@ -10,7 +10,7 @@ t.fy — набор для чата Twitch: клиент для ПК, прило
 |---|---|
 | `tfy-setup.exe` | **Установщик** клиента t.fy для Windows 10/11 (64-бит), обновляется сам |
 | `tfy-windows-x64.zip` | Тот же клиент без установки (портативный, без автообновления) |
-| [`tfy-android.apk`](https://github.com/torryfy/tfy-download/releases/tag/android-v0.3.2) | Приложение для телефонов и планшетов Android 8.0 и новее (отдельная страница) |
+| [`tfy-android.apk`](https://github.com/torryfy/tfy-download/releases/tag/android-v0.4.3) | Приложение для телефонов и планшетов Android 8.0 и новее (отдельная страница) |
 | `tfy-extension-chromium.zip` | Расширение для Chrome, Opera, Edge, Brave, Яндекс Браузера |
 | `tfy-overlay.zip` | Прозрачный чат для OBS (Browser Source) |
 | `SHA256SUMS.txt` | Контрольные суммы файлов |
@@ -23,6 +23,7 @@ t.fy — набор для чата Twitch: клиент для ПК, прило
   4 анимации и 6 шрифтов. Ник выглядит одинаково в клиенте, в браузере (и с 7TV) и в OBS.
 - **Клиент для ПК:** темы, русский интерфейс, растягиваемая карточка профиля со стажем подписки,
   базой известных ботов и историей банов, карточки донатов DonationAlerts и DonatePay.
+- **Приложение для Android:** стримы и чат, дропсы по играм из твоей библиотеки Steam, баллы, уведомления о стримах.
 - **Чат для OBS:** прозрачный, смайлы 7TV / BTTV / FFZ, звёздочки, стили ников и покупки за баллы.
 
 ## Установка
@@ -47,9 +48,19 @@ t.fy — набор для чата Twitch: клиент для ПК, прило
 запасные адреса. Если не помогло — напиши, это поможет добавить новый.
 
 ### Приложение для Android
-1. На телефоне открой [страницу приложения](https://github.com/torryfy/tfy-download/releases/tag/android-v0.3.2) и скачай `tfy-android.apk`.
+1. На телефоне открой [страницу приложения](https://github.com/torryfy/tfy-download/releases/tag/android-v0.4.3) и скачай `tfy-android.apk`.
 2. Открой файл. Телефон попросит разрешить браузеру установку приложений: разреши и нажми **Установить**.
 3. Войди через Twitch. Для баллов и дропсов введи ключ t.fy в профиле, он тот же, что на ПК.
+   Нет ключа? Нажми «Получить ключ t.fy»: приложение откроет канал автора, напиши ему в чат на стриме.
+
+**Дропсы.** Во вкладке «Дропсы»:
+- **Подключить Steam:** войди на странице Steam, и игры из библиотеки, по которым сейчас идут дропсы, сами появятся в списке.
+  Приложение берёт только список игр и сразу стирает вход в Steam с телефона. Другие игры добавляются кнопкой «+».
+- **Автопросмотр:** t.fy сам открывает стрим, где награду дают за минуты, и показывает, сколько засчитано.
+  «Открыть чат стрима» покажет чат под видео.
+- **С выключенным экраном:** по умолчанию выключено. Twitch не одобряет просмотр без зрителя и может не засчитать минуты
+  или наказать аккаунт, поэтому включай на свою ответственность.
+- **Награды** забираешь ты сам в инвентаре Twitch. Чтобы они пришли, привяжи аккаунт игры к Twitch.
 
 Когда выйдет новая версия, приложение скажет об этом в профиле. Она ставится поверх, вход и настройки сохраняются.
 
@@ -77,6 +88,7 @@ t.fy — набор для чата Twitch: клиент для ПК, прило
   в PowerShell `Get-FileHash .\tfy-windows-x64.zip` — значение должно совпасть.
 - Скачивай t.fy **только отсюда**. Если кто-то присылает «t.fy» с другого сайта, не запускай.
 - Программа не просит твой пароль от Twitch: вход идёт через официальную страницу Twitch.
+  Вход в Steam в приложении тоже идёт на странице самого Steam, список игр остаётся на телефоне.
 - Все баллы и покупки считает сервер. Изменённая программа не может начислить себе баллы
   или повлиять на чужие: сервер проверяет вход через Twitch, время просмотра, дневные лимиты и частоту запросов.
 - Чат для OBS работает без входа и токенов. Токены донатов хранятся только в твоём `config.js`,
@@ -105,7 +117,7 @@ This repository holds **ready-to-use programs only** — grab them from
 | File | What it is |
 |---|---|
 | `tfy-windows-x64.zip` | t.fy desktop client for Windows 10/11 (64-bit) |
-| [`tfy-android.apk`](https://github.com/torryfy/tfy-download/releases/tag/android-v0.3.2) | App for phones and tablets, Android 8.0 or newer (its own page) |
+| [`tfy-android.apk`](https://github.com/torryfy/tfy-download/releases/tag/android-v0.4.3) | App for phones and tablets, Android 8.0 or newer (its own page) |
 | `tfy-extension-chromium.zip` | Extension for Chrome, Opera, Edge, Brave |
 | `tfy-overlay.zip` | Transparent chat for OBS (Browser Source) |
 | `SHA256SUMS.txt` | File checksums |
@@ -117,6 +129,7 @@ This repository holds **ready-to-use programs only** — grab them from
   in the browser (7TV included) and in OBS.
 - **Desktop client:** themes, a resizable profile card with sub age, known-bot list and ban history,
   DonationAlerts / DonatePay cards.
+- **Android app:** streams and chat, drops for the games of your Steam library, points, stream notifications.
 - **OBS chat:** transparent, 7TV / BTTV / FFZ emotes, badges, nick styles and point purchases.
 
 ### Install
@@ -125,8 +138,11 @@ This repository holds **ready-to-use programs only** — grab them from
 SHA-256 and installs it. A portable copy is in `tfy-windows-x64.zip`. Sign in with Twitch. Points and purchases need a **t.fy key** from the streamer, bound to your Twitch account
 (enter it in the t.fy settings tab or in the extension popup). To update, unzip the new version over the old folder.
 
-**Android:** open [the app page](https://github.com/torryfy/tfy-download/releases/tag/android-v0.3.2) on the phone, download `tfy-android.apk`, open it and allow the browser to install apps.
+**Android:** open [the app page](https://github.com/torryfy/tfy-download/releases/tag/android-v0.4.3) on the phone, download `tfy-android.apk`, open it and allow the browser to install apps.
 New versions are announced in the app's profile and install over the old one.
+In the Drops tab connect Steam (login on Steam's own page; only the list of games is taken and the login is wiped from the phone)
+or add games with "+", then turn on auto-watching. Drops need a t.fy key: "Get a t.fy key" opens the author's channel.
+Watching with the screen off is off by default: Twitch does not approve of watching with nobody there, so it is at your own risk.
 
 **Extension:** unzip `tfy-extension-chromium.zip` to a folder you will keep, open `chrome://extensions`
 (or `opera://extensions`, `edge://extensions`), turn on **Developer mode**, click **Load unpacked**

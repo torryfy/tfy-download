@@ -2,7 +2,7 @@
 
 **RU** · [English below](#english)
 
-t.fy — набор для чата Twitch: клиент для ПК, расширение для браузера и чат для OBS.
+t.fy — набор для чата Twitch: клиент для ПК, приложение для Android, расширение для браузера и чат для OBS.
 Здесь лежат **только готовые программы**. Скачивать их нужно со страницы
 **[Releases](https://github.com/torryfy/tfy-download/releases/latest)**.
 
@@ -10,6 +10,7 @@ t.fy — набор для чата Twitch: клиент для ПК, расши
 |---|---|
 | `tfy-setup.exe` | **Установщик** клиента t.fy для Windows 10/11 (64-бит), обновляется сам |
 | `tfy-windows-x64.zip` | Тот же клиент без установки (портативный, без автообновления) |
+| [`tfy-android.apk`](https://github.com/torryfy/tfy-download/releases/tag/android-v0.3.2) | Приложение для телефонов и планшетов Android 8.0 и новее (отдельная страница) |
 | `tfy-extension-chromium.zip` | Расширение для Chrome, Opera, Edge, Brave, Яндекс Браузера |
 | `tfy-overlay.zip` | Прозрачный чат для OBS (Browser Source) |
 | `SHA256SUMS.txt` | Контрольные суммы файлов |
@@ -44,6 +45,13 @@ t.fy — набор для чата Twitch: клиент для ПК, расши
 
 **Не открывается сервер (у некоторых провайдеров, например МТС)?** t.fy и расширение сами пробуют
 запасные адреса. Если не помогло — напиши, это поможет добавить новый.
+
+### Приложение для Android
+1. На телефоне открой [страницу приложения](https://github.com/torryfy/tfy-download/releases/tag/android-v0.3.2) и скачай `tfy-android.apk`.
+2. Открой файл. Телефон попросит разрешить браузеру установку приложений: разреши и нажми **Установить**.
+3. Войди через Twitch. Для баллов и дропсов введи ключ t.fy в профиле, он тот же, что на ПК.
+
+Когда выйдет новая версия, приложение скажет об этом в профиле. Она ставится поверх, вход и настройки сохраняются.
 
 ### Расширение для браузера
 Расширения пока нет в магазине Chrome, поэтому оно ставится вручную:
@@ -90,13 +98,14 @@ t.fy — набор для чата Twitch: клиент для ПК, расши
 
 ## English
 
-t.fy is a Twitch chat kit: a desktop client, a browser extension and an OBS chat overlay.
+t.fy is a Twitch chat kit: a desktop client, an Android app, a browser extension and an OBS chat overlay.
 This repository holds **ready-to-use programs only** — grab them from
 **[Releases](https://github.com/torryfy/tfy-download/releases/latest)**.
 
 | File | What it is |
 |---|---|
 | `tfy-windows-x64.zip` | t.fy desktop client for Windows 10/11 (64-bit) |
+| [`tfy-android.apk`](https://github.com/torryfy/tfy-download/releases/tag/android-v0.3.2) | App for phones and tablets, Android 8.0 or newer (its own page) |
 | `tfy-extension-chromium.zip` | Extension for Chrome, Opera, Edge, Brave |
 | `tfy-overlay.zip` | Transparent chat for OBS (Browser Source) |
 | `SHA256SUMS.txt` | File checksums |
@@ -115,6 +124,9 @@ This repository holds **ready-to-use programs only** — grab them from
 **More info → Run anyway**). t.fy updates itself: it checks for new versions, verifies the installer by
 SHA-256 and installs it. A portable copy is in `tfy-windows-x64.zip`. Sign in with Twitch. Points and purchases need a **t.fy key** from the streamer, bound to your Twitch account
 (enter it in the t.fy settings tab or in the extension popup). To update, unzip the new version over the old folder.
+
+**Android:** open [the app page](https://github.com/torryfy/tfy-download/releases/tag/android-v0.3.2) on the phone, download `tfy-android.apk`, open it and allow the browser to install apps.
+New versions are announced in the app's profile and install over the old one.
 
 **Extension:** unzip `tfy-extension-chromium.zip` to a folder you will keep, open `chrome://extensions`
 (or `opera://extensions`, `edge://extensions`), turn on **Developer mode**, click **Load unpacked**
